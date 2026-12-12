@@ -1,0 +1,3 @@
+Wrzuc zawartosc tego folderu (razem z .github) do NOWEGO repozytorium na GitHubie
+(np. aimassist), poczekaj na zielony build w zakladce Actions i pobierz
+aimassist-jar z sekcji Artifacts. Uzyj pliku bez -sources.
